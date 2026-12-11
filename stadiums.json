@@ -4,62 +4,233 @@
         "name": "대전 한화생명 볼파크",
         "team": "한화 이글스",
         "location": "대전",
-        "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/daejeon.jpg"
+        "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/daejeon.jpg",
+        "address": "대전광역시 중구 대종로 373",
+        "transport": "대전 지하철 1호선 중구청역 또는 중앙로역에서 도보 이동하거나 시내버스를 이용하여 한밭종합운동장 인근에서 하차하세요.",
+        "foods": [
+            {
+                "name": "농심가락",
+                "description": "열무냉면&쌀떡볶이&어묵우동",
+                "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/nongsim.jpg"
+            },
+            {
+                "name": "바로그집 떡볶이",
+                "description": "한 번도 안먹어본 사람은 있어도 한 번만 먹는 사람은 없다는 대전의 유명 떡볶이",
+                "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/tteokbokki.jpg"
+            },
+            {
+                "name": "새마을식당",
+                "description": "따뜻한 삼겹살과 시원한 냉김치말이국수의 환성적인 조화",
+                "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/samgyeopsal.jpg"
+            }
+        ]
     },
     {
         "id": 2,
         "name": "잠실야구장",
         "team": "LG 트윈스 / 두산 베어스",
         "location": "서울",
-        "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/jamsil.jpg"
+        "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/jamsil.jpg",
+        "address": "서울특별시 송파구 올림픽로 25",
+        "transport": "지하철 2호선 또는 9호선 종합운동장역 5번 또는 6번 출구에서 도보로 이동할 수 있습니다.",
+        "foods": [
+            {
+                "name": "잠실원샷",
+                "description": "치킨과 칠리새우를 콜라와 한 번에!",
+                "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/oneshotchicken.jpg"
+            },
+            {
+                "name": "통빱",
+                "description": "잠실 갔는데 여기 안가는 사람 없다",
+                "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/noodles.jpg"
+            },
+            {
+                "name": "픽베이크",
+                "description": "혈압 오르는 야구엔, 달달한 에그타르트로!",
+                "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/eggtart.jpg"
+            }
+        ]
     },
     {
         "id": 3,
         "name": "사직야구장",
         "team": "롯데 자이언츠",
         "location": "부산",
-        "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/sajik.jpg"
+        "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/sajik.jpg",
+        "address": "부산광역시 동래구 사직로 45",
+        "transport": "부산 지하철 3호선 사직역 또는 종합운동장역에서 하차한 뒤 야구장까지 도보로 이동하세요.",
+        "foods": [
+            {
+                "name": "반할크림새우",
+                "description": "크림새우 하나 먹고 야구 한 번 보고",
+                "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/cream.jpg"
+            },
+            {
+                "name": "가온밀면",
+                "description": "시원한 육수와 쫄깃한 면발이 매력적인 부산식 밀면입니다.",
+                "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/milmyeon.jpg"
+            },
+            {
+                "name": "다리집 오징어튀김",
+                "description": "두툼한 오징어에 바삭한 튀김옷을 입힌 부산의 인기 분식 메뉴입니다.",
+                "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/friedsquid.jpg"
+            }
+        ]
     },
     {
         "id": 4,
         "name": "대구 삼성 라이온즈 파크",
         "team": "삼성 라이온즈",
         "location": "대구",
-        "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/daegu.jpg"
+        "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/daegu.jpg",
+        "address": "대구광역시 수성구 야구전설로 1",
+        "transport": "대구 지하철 2호선 수성알파시티역에서 하차하면 야구장으로 편리하게 이동할 수 있습니다.",
+        "foods": [
+            {
+                "name": "연막창",
+                "description": "대구의 유명맛집을 야구장에서도 즐길 수 있다니!",
+                "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/makchang.jpg"
+            },
+            {
+                "name": "해피치즈스마일 떡볶이",
+                "description": "쫄깃한 떡과 바삭한 튀김을 함께 즐기기 좋은 분식 메뉴입니다.",
+                "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/tteokbokki.jpg"
+            },
+            {
+                "name": "장여사 나뭇잎 만두",
+                "description": "겉은 바삭하고 속은 촉촉해 경기 관람 중 간편하게 즐기기 좋은 메뉴입니다.",
+                "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/dumpling.jpg"
+            }
+        ]
     },
     {
         "id": 5,
         "name": "광주-기아 챔피언스 필드",
-        "team": "기아 타이거즈",
+        "team": "KIA 타이거즈",
         "location": "광주",
-        "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/gwangju.jpg"
+        "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/gwangju.jpg",
+        "address": "광주 북구 서림로 10",
+        "transport": "광주종합버스터미널 또는 광주역에서 시내버스나 택시를 이용하세요. 경기일에는 대중교통 이용을 권장합니다.",
+        "foods": [
+            {
+                "name": "자문밖",
+                "description": "야구장에서 먹는 고기, 차원이 달라!",
+                "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/jamun.jpg"
+            },
+            {
+                "name": "광주 원샷",
+                "description": "야구모자 모양컵에 치킨과 감튀, 맥주나 탄슨음료를 함께!",
+                "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/chicken.jpg"
+            },
+            {
+                "name": "인크커피",
+                "description": "야구공빵과 갈릭 야구배트는 필수로 먹어봐야함!",
+                "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/inc.jpg"
+            }
+        ]
     },
     {
         "id": 6,
-        "name": "인천 SSG 랜더스 필드",
+        "name": "인천 SSG 랜더스필드",
         "team": "SSG 랜더스",
         "location": "인천",
-        "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/incheon.jpg"
+        "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/incheon.jpg",
+        "address": "인천광역시 미추홀구 매소홀로 618",
+        "transport": "인천 지하철 1호선 문학경기장역 2번 출구에서 하차한 뒤 야구장까지 도보로 이동하세요.",
+        "foods": [
+            {
+                "name": "스테이션",
+                "description": "랜더스 필드 크림새우가 전설이라며",
+                "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/creamshrimp.jpg"
+            },
+            {
+                "name": "허갈닭강정",
+                "description": "한입 크기의 바삭한 닭고기에 달콤한 양념을 입힌 야구장 먹거리입니다.",
+                "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/dakgangjeong.jpg"
+            },
+            {
+                "name": "노브랜드버거",
+                "description": "간단하게 햄버거는 너무 좋지",
+                "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/nobrand.jpg"
+            }
+        ]
     },
     {
         "id": 7,
         "name": "수원 KT 위즈 파크",
         "team": "KT 위즈",
         "location": "수원",
-        "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/suwon.jpg"
+        "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/suwon.jpg",
+        "address": "경기도 수원시 장안구 경수대로 893",
+        "transport": "수원역, 화서역 또는 성균관대역에서 시내버스로 환승하여 수원종합운동장 인근 정류장에서 하차하세요.",
+        "foods": [
+            {
+                "name": "진미통닭",
+                "description": "바삭한 튀김옷이 매력적인 수원 통닭골목의 대표적인 치킨입니다.",
+                "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/tongdak.jpg"
+            },
+            {
+                "name": "보영만두",
+                "description": "육즙이 가득한 만두를 바삭하게 구워 즐길 수 있는 수원의 인기 먹거리입니다.",
+                "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/dumpling.jpg"
+            },
+            {
+                "name": "정지영커피로스터즈",
+                "description": "여름에 더워죽겠을 때 맛있는 커피 한 잔!",
+                "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/jjeongjpg"
+            }
+        ]
     },
     {
         "id": 8,
         "name": "창원 NC 파크",
         "team": "NC 다이노스",
         "location": "창원",
-        "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/changwon.jpg"
+        "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/changwon.jpg",
+        "address": "경상남도 창원시 마산회원구 삼호로 63",
+        "transport": "마산역 또는 마산시외버스터미널에서 시내버스나 택시를 이용하여 창원 NC 파크로 이동하세요.",
+        "foods": [
+            {
+                "name": "해피치즈스마일",
+                "description": "망고빙수와 떡볶이를 한 번에!",
+                "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/happy.jpg"
+            },
+            {
+                "name": "공룡상회",
+                "description": "새우강정과 닭강정, 김치말이 국수와 수제 어묵까지!",
+                "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/gong.jpg"
+            },
+            {
+                "name": "비어배트 맥주부스",
+                "description": "맥주를 신키면 배트를 준다고?",
+                "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/beer.jpg"
+            }
+        ]
     },
     {
         "id": 9,
         "name": "고척스카이돔",
         "team": "키움 히어로즈",
         "location": "서울",
-        "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/gocheok.jpg"
+        "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/gocheok.jpg",
+        "address": "서울특별시 구로구 경인로 430",
+        "transport": "수도권 지하철 1호선 구일역 2번 출구에서 하차한 뒤 고척스카이돔까지 도보로 이동하세요.",
+        "foods": [
+            {
+                "name": "쉬림프쉐프",
+                "description": "여기 마라크림새우 먹어보면 이제 다른곳 못감",
+                "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/creamshrimp.jpg"
+            },
+            {
+                "name": "육회바른연어",
+                "description": "육회 초밥과 쫄면 같이 먹으면 얼마나 맛있게요",
+                "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/yukhel.jpg"
+            },
+            {
+                "name": "백남옥 손만두 고척점",
+                "description": "소시지와 빵을 함께 즐길 수 있어 경기 관람 중 간편하게 먹기 좋은 간식입니다.",
+                "imgSrc": "https://raw.githubusercontent.com/mempress-cell/ballpark-data/main/mandu.jpg"
+            }
+        ]
     }
 ]
